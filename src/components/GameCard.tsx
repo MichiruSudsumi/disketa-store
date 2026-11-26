@@ -4,7 +4,7 @@ import { cn, formatPrice } from "@/lib/utils"
 import { useStore } from "@/cart-context"
 
 export function GameCard({ game }: { game: Game }) {
-  const { addToCart, setDrawerOpen, favorites, toggleFavorite } = useStore()
+  const { addToCart, setPanel, favorites, toggleFavorite } = useStore()
   const fav = favorites.includes(game.id)
   const discount = game.oldPrice ? Math.round((1 - game.price / game.oldPrice) * 100) : 0
 
@@ -66,7 +66,7 @@ export function GameCard({ game }: { game: Game }) {
         <button
           onClick={() => {
             addToCart(game)
-            setDrawerOpen(true)
+            setPanel("cart")
           }}
           className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground transition-transform hover:scale-105 active:scale-95"
           aria-label={`Купить ${game.title}`}

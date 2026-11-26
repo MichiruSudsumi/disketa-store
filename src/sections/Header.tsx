@@ -6,7 +6,7 @@ import { useStore } from "@/cart-context"
 import { Logo } from "@/components/Logo"
 
 export function Header() {
-  const { cartCount, setDrawerOpen, favorites } = useStore()
+  const { cartCount, setPanel, favorites } = useStore()
   const [query, setQuery] = useState("")
   const [searchOpen, setSearchOpen] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -112,6 +112,7 @@ export function Header() {
 
           <div className="ml-auto flex items-center gap-1 md:ml-0">
             <button
+              onClick={() => setPanel("fav")}
               className="relative grid h-10 w-10 place-items-center rounded-xl transition-colors hover:bg-secondary"
               aria-label="Избранное"
             >
@@ -123,13 +124,14 @@ export function Header() {
               )}
             </button>
             <button
+              onClick={() => setPanel("profile")}
               className="relative grid h-10 w-10 place-items-center rounded-xl transition-colors hover:bg-secondary"
               aria-label="Личный кабинет"
             >
               <User className="h-5 w-5" />
             </button>
             <button
-              onClick={() => setDrawerOpen(true)}
+              onClick={() => setPanel("cart")}
               className="relative grid h-10 w-10 place-items-center rounded-xl transition-colors hover:bg-secondary"
               aria-label="Корзина"
             >

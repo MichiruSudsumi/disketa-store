@@ -1,5 +1,6 @@
 import { StoreProvider } from "@/cart-context"
 import { CartDrawer } from "@/components/CartDrawer"
+import { FavoritesPanel, ProfilePanel } from "@/components/UserDrawer"
 import { Header } from "@/sections/Header"
 import { Hero } from "@/sections/Hero"
 import { Benefits } from "@/sections/Benefits"
@@ -25,6 +26,8 @@ export default function App() {
       </main>
       <Footer />
       <CartDrawer />
+      <FavoritesPanel />
+      <ProfilePanel />
     </StoreProvider>
   )
 }
