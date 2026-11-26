@@ -5,8 +5,8 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        display: ['"Unbounded"', '"PT Root UI"', "system-ui", "sans-serif"],
-        sans: ['"PT Root UI"', '"Manrope"', '"Segoe UI"', "system-ui", "sans-serif"],
+        display: ['"PT Root UI"', "system-ui", "sans-serif"],
+        sans: ['"PT Root UI"', '"Segoe UI"', "system-ui", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
