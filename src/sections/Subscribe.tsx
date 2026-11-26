@@ -15,12 +15,12 @@ export function Subscribe() {
 
   return (
     <section className="mx-auto max-w-7xl px-4 pt-14">
-      <div className="relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/15 via-card to-card p-7 sm:p-10">
+      <div className="relative overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/15 via-card to-card p-8 sm:p-12">
         <div className="absolute -right-10 -top-10 h-44 w-44 rounded-full bg-primary/10 blur-2xl" />
-        <div className="relative grid items-center gap-6 lg:grid-cols-2">
-          <div>
+        <div className="relative grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          <div className="max-w-md">
             <h2 className="font-display text-2xl font-bold sm:text-3xl">Скидка 5% за подписку</h2>
-            <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
               Расскажем о крупных распродажах, новых предзаказах и раздачах бонусов. Промокод придёт сразу после подтверждения.
             </p>
           </div>
